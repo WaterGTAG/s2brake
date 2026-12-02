@@ -5,7 +5,7 @@ Please this is is a PLUGIN meant for servers. If you want a mod, I recommend [Mi
 
 ## Where to Download
 - GitHub Releases: <https://github.com/WaterGTAG/s2brake/releases>
-- Modrinth: <https://modrinth.com/plugin/s2brake> **(Under review as of Sep 10)**
+- Modrinth: <https://modrinth.com/plugin/s2brake>
 
 ## Supported Plugin Loaders
 - Paper
